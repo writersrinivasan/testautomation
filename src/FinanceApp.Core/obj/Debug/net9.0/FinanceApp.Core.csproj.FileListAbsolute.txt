@@ -1,0 +1,12 @@
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/bin/Debug/net9.0/FinanceApp.Core.deps.json
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/bin/Debug/net9.0/FinanceApp.Core.dll
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/bin/Debug/net9.0/FinanceApp.Core.pdb
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/obj/Debug/net9.0/FinanceApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/obj/Debug/net9.0/FinanceApp.Core.AssemblyInfoInputs.cache
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/obj/Debug/net9.0/FinanceApp.Core.AssemblyInfo.cs
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/obj/Debug/net9.0/FinanceApp.Core.csproj.CoreCompileInputs.cache
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/obj/Debug/net9.0/FinanceApp.Core.sourcelink.json
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/obj/Debug/net9.0/FinanceApp.Core.dll
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/obj/Debug/net9.0/refint/FinanceApp.Core.dll
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/obj/Debug/net9.0/FinanceApp.Core.pdb
+/Users/srinivasanramanujam/Documents/AgenticAI/testcases-banking/src/FinanceApp.Core/obj/Debug/net9.0/ref/FinanceApp.Core.dll
